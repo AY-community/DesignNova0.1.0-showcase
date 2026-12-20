@@ -76,15 +76,22 @@ Pages that fail quality checks are rejected or repaired automatically—never ha
 
 ## How It Works
 
-```mermaid
-flowchart LR
-    A["Plain-Language Brief"] --> B["Creative Direction & Brand Strategy"]
-    B --> C["Seeded Art Direction & Design System"]
-    C --> D["Deterministic Composition"]
-    D --> E["Multi-Width Design Gate (8 Viewports)"]
-    E -->|Pass| F["Self-Contained Landing Page"]
-    E -->|Fail| G["Targeted Repair & Re-Check"]
-    G --> E
+```text
+Plain-Language Brief
+        │
+        ▼
+Creative Direction & Brand Strategy
+        │
+        ▼
+Seeded Art Direction & Design System
+        │
+        ▼
+Deterministic Composition
+        │
+        ▼
+Multi-Width Design Gate (8 Viewports)
+   ├── Pass ──► Self-Contained Landing Page
+   └── Fail ──► Targeted Repair & Re-Check (re-runs gate)
 ```
 
 ---
